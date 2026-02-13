@@ -1,0 +1,9 @@
+{
+  "tabWidth": 2,
+  "useTabs": false,
+  "singleQuote": true,
+  "braceStyle": "1tbs",
+  "plugins": ["@prettier/plugin-php"],
+  "phpVersion": "8.0",
+  "printWidth": 120
+}

@@ -1,0 +1,215 @@
+:root {
+  --bg-color: #f4f7f6;
+  --form-bg: #ffffff;
+  --button-bg: #3498db;
+  --button-bg-hover: #2980b9;
+  --error-bg: #fdecea;
+  --text-color: #333333;
+  --text-muted: #777777;
+  --text-button: white;
+  --border-color: #dddddd;
+  --error-color: #e74c3c;
+  --disabled-color: #bdc3c7;
+  --input-focus: rgba(52, 152, 219, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.empty {
+  border: 1px solid var(--error-color);
+  outline: none;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: var(--text-color);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+form,
+.order-summary,
+.shipping-details {
+  background-color: var(--form-bg);
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid var(--border-color);
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+select {
+  cursor: pointer;
+  background-color: var(--form-bg);
+}
+
+input:focus,
+select:focus {
+  border-color: var(--button-bg);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--input-focus);
+}
+
+.input-group-checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+input[type='checkbox'] {
+  cursor: pointer;
+  width: auto;
+  margin: 0;
+  transform: scale(1.15);
+}
+
+.input-group-checkbox label {
+  margin-bottom: 2px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+select[name='prefix'] {
+  flex: 0 0 80px;
+}
+
+input[name='quantity'] {
+  flex: 0 0 70px;
+  text-align: center;
+}
+
+.required-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: -5px;
+  text-align: right;
+}
+
+.total-price-with-vat {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--text-color);
+  margin-bottom: 5px;
+}
+
+.total-price {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: normal;
+}
+
+button {
+  padding: 10px;
+  background-color: var(--button-bg);
+  color: var(--text-button);
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: var(--button-bg-hover);
+}
+
+.submit-btn:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.error-box {
+  background-color: var(--error-bg);
+  border: 1px solid var(--error-color);
+  color: var(--error-color);
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.error-box ul {
+  margin: 10px 0 0 20px;
+}
+
+.thank-you-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+}
+
+.product {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.order-summary,
+.shipping-details {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 7px;
+}
+
+.thank-you-container ul {
+  list-style: none;
+}
+
+.btn {
+  text-decoration: none;
+  color: var(--text-button);
+  margin: 0 10px;
+}

@@ -1,0 +1,16 @@
+# --- ZÁVISLOSTI (To nejdůležitější) ---
+# Složka vendor se vytvoří příkazem 'composer install', nepatří do Gitu
+/vendor/
+/node_modules/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.env
+config.local.php
+
+
+*.log
+error_log
